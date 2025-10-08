@@ -25,17 +25,12 @@ export const authorType = defineType({
         hotspot: true,
       },
     }),
+    // ... existing code ...
     defineField({
       name: 'bio',
-      type: 'array',
-      of: [
-        defineArrayMember({
-          type: 'block',
-          styles: [{title: 'Normal', value: 'normal'}],
-          lists: [],
-        }),
-      ],
+      type: 'blockContent',
     }),
+    // ... existing code ...
   ],
   preview: {
     select: {
