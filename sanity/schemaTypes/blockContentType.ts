@@ -1,4 +1,4 @@
-import {defineType, defineArrayMember} from 'sanity'
+import {defineType, defineArrayMember, defineField} from 'sanity'
 import {ImageIcon} from '@sanity/icons'
 
 /**
@@ -25,11 +25,7 @@ export const blockContentType = defineType({
       icon: ImageIcon,
       options: {hotspot: true},
       fields: [
-        {
-          name: 'alt',
-          type: 'string',
-          title: 'Alternative Text',
-        }
+        defineField({ name: 'alt', type: 'string', title: 'Alternative Text' })
       ]
     }),
   ],
