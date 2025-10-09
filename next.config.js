@@ -2,11 +2,11 @@
 
 const nextConfig = {
   reactStrictMode: true,
-  swcMinify: true,
   
   // Performance optimizations
   experimental: {
-    optimizeCss: true,
+    // Temporarily removed optimizeCss to fix critters module error
+    // optimizeCss: true,
     optimizePackageImports: ['framer-motion', 'next-themes'],
   },
   

@@ -21,8 +21,8 @@ export const postType = defineType({
     defineField({
       name: 'author',
       type: 'reference',
-      to: {type: 'author'},
-    }),
+      to: [{ type: 'author' }],
+    } as any),
     defineField({
       name: 'mainImage',
       type: 'image',
@@ -36,18 +36,17 @@ export const postType = defineType({
           title: 'Alternative text',
         })
       ]
-    }),
+    } as any),
     defineField({
       name: 'categories',
       type: 'array',
-      of: [defineArrayMember({type: 'reference', to: {type: 'category'}})],
-    }),
+      of: [defineArrayMember({ type: 'reference', to: [{ type: 'category' }] } as any)],
+    } as any),
     defineField({
       name: 'excerpt',
       type: 'text',
       title: 'Excerpt',
       description: 'A brief summary of the post for previews',
-      rows: 4,
     }),
     defineField({
       name: 'publishedAt',
